@@ -1,6 +1,6 @@
 ---
 name: sigmaos-heroic-maintenance
-description: Maintain SigmaOS-heroic (sigmaos): Heroic Games Launcher launcher.
+description: "Maintain SigmaOS-heroic (sigmaos): Heroic Games Launcher launcher."
 ---
 
 # SigmaOS-heroic Maintenance & Parity Skill
