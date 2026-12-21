@@ -7,6 +7,17 @@
 - **Tests:** `tests/` present
 - **Provides:** `heroic_launcher`
 
+## CLI
+
+```
+sigmaos-heroic — SigmaOS Heroic Games Launcher launcher
+
+Usage: sigmaos-heroic [app-args...]
+
+Candidates (first available wins): heroic:heroicgameslauncher
+Set SIGMAOS_HEROIC_APPS="app1:app2" to override.
+```
+
 ## Next milestone
 
 desktop integration
