@@ -15,7 +15,7 @@
 
 ## Contract
 
-- Provides:  heroic_launcher
+- Provides:  `heroic_launcher`
 - Depends on:  
 - Interconnect hook: `tools-sigmaos.sh`
 
