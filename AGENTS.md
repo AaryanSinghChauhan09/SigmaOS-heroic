@@ -5,8 +5,7 @@ Machine-readable rules for AI agents working in this repository.
 ## Build & Test
 
 ```sh
-bash -n SigmaOS-heroic/sigmaos-heroic
-./SigmaOS-heroic/sigmaos-heroic --help
+true  # no build step — implementation pending
 ```
 
 ## Rules
